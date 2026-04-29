@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <!-- Wichtige Meta-Informationen -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Code</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
+    
+    <!-- Verbindung zur CSS-Datei -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== HEADER (Kopfbereich) ========== -->
+    <header>
+        <h1 id="title">Cookie Code</h1>
+        <p>Teile deinen Code ganz einfach!</p>
+    </header>
+
+    <main>
+        <!-- ABSCHNITT: Willkommen -->
+        <div class="vier">
+            <section id="videos">
+                <h2>Willkommen auf Cookie Code!</h2>
+                <p>Hier kannst du Code-Dateien (.txt) hoch- und herunterladen.</p>
+            </section>
+        </div>
+
+        <!-- ABSCHNITT: Hier kommen die hochgeladenen Dateien (Bubbles) hin -->
+        <section id="code-bubbles-bereich">
+            <h3>Hochgeladene Codes:</h3>
+            <!-- Dieser leere div wird von JavaScript mit Bubbles gefüllt -->
+            <div id="bubbles-container"></div>
+        </section>
+
+        <!-- Upload Button in der Mitte -->
+        <div class="elf">
+            <button id="openBtn">Upload</button>
+        </div>
+
+        <!-- Das Pop-up Fenster -->
+        <dialog id="meinPopup">
+            <h2>Code Upload</h2>
+            <p>Wähle eine .txt Datei zum Hochladen aus.</p>
+            
+            <!-- Hier wählt man die Datei aus (nur .txt erlaubt) -->
+            <input type="file" id="fileInput" accept=".txt">
+            <br><br>
+            
+            <button id="saveUploadBtn">Hochladen</button>
+            <button id="closeBtn">Schliessen</button>
+        </dialog>
+    </main>
+
+    <br><br><br>
+
+    <!-- ========== FOOTER (Fußbereich) ========== -->
+    <footer>
+        <p>Copyright © 2026 - Lion Elia Hunziker <br> All rights reserved</p>
+    </footer>
+
+    <!-- JavaScript ganz am Ende laden -->
+    <script src="java.js"></script>          
+</body>
+</html>

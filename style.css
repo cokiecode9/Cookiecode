@@ -1,0 +1,141 @@
+@import url(https://blackfridayfont.com/playground.html?font=Mountain%20and%20Nature);
+
+/* ===== GRUNDEINSTELLUNGEN ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Indie Flower", cursive;
+    font-weight: 400;
+    background-color: #f4f4f4; /* Bisschen hellerer Hintergrund für die ganze Seite */
+}
+
+#title {
+    font-size: 7vw;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #00ff22;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 30px;
+}
+
+/* ===== HAUPTINHALT ===== */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    background-color: rgb(172, 172, 172);
+    margin: 20px 0;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.vier {
+    text-align: center;
+}
+
+/* ===== BUTTONS ===== */
+button {
+    background-color: #00ff22;
+    color: rgb(0, 0, 0);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: inherit; /* Nimmt die Indie Flower Schriftart */
+    font-weight: bold;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #00cc1c; /* Etwas dunkler beim Drüberfahren */
+}
+
+/* Der Upload Button in der Mitte */
+.elf {
+    text-align: center;
+    margin: 30px 0;
+}
+
+/* ===== POP-UP (Dialog) ===== */
+dialog {
+    border: none;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    margin: auto;
+    text-align: center;
+    background-color: rgb(172, 172, 172);
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+input[type="file"] {
+    margin: 15px 0;
+    font-family: inherit;
+}
+
+/* ===== BUBBLES FÜR DIE DATEIEN ===== */
+#bubbles-container {
+    display: flex;         /* Elemente nebeneinander anordnen */
+    flex-wrap: wrap;       /* Umbrechen, wenn kein Platz mehr ist */
+    gap: 15px;             /* Abstand zwischen den Bubbles */
+    margin-top: 20px;
+    justify-content: left; /* Von links nach rechts */
+}
+
+.bubble {
+    background-color: #000000;
+    color: #00ff22;
+    padding: 15px;
+    border-radius: 20px;
+    border: 2px solid #00ff22;
+    text-align: center;
+    width: 200px; /* Feste Breite für die Bubbles */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.bubble p {
+    font-size: 18px;
+    word-break: break-all; /* Falls der Dateiname zu lang ist */
+}
+
+/* Kleine Buttons in der Bubble */
+.bubble button {
+    padding: 5px 10px;
+    font-size: 14px;
+    margin-top: 10px;
+    width: 90%;
+}
+
+.delete-btn {
+    background-color: #ff4444; /* Rot für Löschen */
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #cc0000;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: rgb(172, 172, 172);
+    color: rgb(46, 46, 46);
+    text-align: center;
+    padding: 20px;
+    border-radius: 15px 15px 0 0;
+    margin-top: 50px;
+}
